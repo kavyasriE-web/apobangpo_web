@@ -1,0 +1,31 @@
+/*targets entire page*/ /*double line comment*/
+body{
+    font-family: sans-serif;
+    background-color: aqua;
+    margin: 20px; /*for space outside the content*/
+}
+header{
+ text-align: center;
+ background-color: white;
+ padding: 20px;/* space inside the box*/
+ border-radius: 10px;/*for rounded corners of box*/
+
+}
+
+section{
+    margin: 2opx 0;/* space above and below each section*/
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+
+}
+
+h2{
+    color: #333;
+
+}ul{
+    list-style-type: square;/*give square bullets instead of normal*/ 
+}
+li{
+    margin-bottom: 5px;/* adding space between skills*?
+}
